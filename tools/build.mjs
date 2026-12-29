@@ -56,12 +56,11 @@ function render(hi,slug){
  const featured=Object.entries(showcase).map(([key,copy])=>{
    const i=works.findIndex(work=>work[0]===key);
    const [,category,post,label]=works[i];
-   const [first,second,lead]=tr(copy);
    const request=t(
      `Hi Sujeet! I like “${tr(label)}” on sujeetarts.shop. Could you quote for a similar ${['','portrait','landscape','still life painting','mural','wildlife painting'][category]} and tell me when it could be ready?`,
      `नमस्ते सुजीत! मुझे sujeetarts.shop पर “${tr(label)}” पसंद आया। ऐसा चित्र बनवाने की कीमत और समय बताएँ।`
    );
-   return {i,key,first,second,lead,quote:request+'\n'+profile+post+'/'};
+   return {i,key,title:tr(label),lead:tr(copy),quote:request+'\n'+profile+post+'/'};
  });
  const quoteLabel=t('Get a quote on WhatsApp','WhatsApp पर कीमत पूछें');
  const workshop=works.findIndex(([key])=>key==='bhu-art-workshop');
@@ -79,11 +78,11 @@ ${video?`<a class="play-badge" href="${video}" data-open="${i}" data-play-video 
  <a class="ask" data-source="${profile+post}/" href="${wa(message+profile+post+'/')}">${isWorkshop?t('Get a quote','कीमत पूछें'):t('Order similar','ऐसा चित्र बनवाएँ')} ${icon('out')}</a>
  </article>`;
  }).join('\n');
- const hero=`<section class="hero" aria-label="${t('Art commissions','अपनी पसंद का चित्र बनवाएँ')}" aria-roledescription="${t('carousel','चित्र स्लाइडर')}"><div class="wrap split">
+ const hero=`<section class="hero" data-art="${featured[0].key}" aria-label="${t('Art commissions','अपनी पसंद का चित्र बनवाएँ')}" aria-roledescription="${t('carousel','चित्र स्लाइडर')}"><div class="wrap split">
  <div class="copy">
  <p class="eyebrow">${t('Sujeet Kumar &nbsp;·&nbsp; Varanasi, India','सुजीत कुमार &nbsp;·&nbsp; वाराणसी, भारत')}</p>
- <h1>${featured.map(({first,second},j)=>`<span class="headline" ${j?'hidden':''}>${first}<br><em>${second}${mark}</em></span>`).join('')}</h1>
- <div class="prompts">${featured.map(({lead},j)=>`<p class="lead" ${j?'aria-hidden="true"':''}>${lead}</p>`).join('')}</div>
+ <h1>${t('Your photo,','आपकी तस्वीर,')}<br><em>${t('hand-drawn.','मेरी कला।')}${mark}</em></h1>
+ <div class="prompts">${featured.map(({title,lead},j)=>`<div class="caption" aria-hidden="${!!j}"><h2>${title}</h2><p class="lead">${lead}</p></div>`).join('')}</div>
  <div class="links">${order(quoteLabel,featured[0].quote)}<a class="watch-link" href="${root}assets/videos/bhu-art-workshop.mp4" data-open="${workshop}" data-play-video>${icon('watch')}${t('Watch me paint','वीडियो देखें')}</a></div>
  </div>
  <div class="showcase">
@@ -93,7 +92,7 @@ ${video?`<a class="play-badge" href="${video}" data-open="${i}" data-play-video 
  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path class="pause" d="M5 3h3v14H5zm7 0h3v14h-3z"/><path class="play" d="M5 2l12 8-12 8z"/></svg></button></div>
  </div>
  <div class="previews" role="group" aria-label="${t('Choose an artwork','चित्र चुनें')}">
- ${featured.map(({key,first,second,quote},j)=>`<button aria-label="${first} ${second}" aria-pressed="${!j}" data-quote="${wa(quote)}"><img alt="" src="${img(thumbnail(key))}"></button>`).join('')}
+ ${featured.map(({key,title,quote},j)=>`<button data-art="${key}" aria-label="${title}" aria-pressed="${!j}" data-quote="${wa(quote)}"><img alt="" src="${img(thumbnail(key))}"></button>`).join('')}
  </div>
  <span class="announcement" aria-live="polite"></span>
  </div></section>`;

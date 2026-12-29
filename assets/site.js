@@ -25,8 +25,7 @@ const slides = all('.print');
 const hero = one('.hero');
 if (hero) {
   const previews = all('.previews button');
-  const leads = all('.prompts .lead');
-  const headlines = all('.headline');
+  const captions = all('.prompts .caption');
   const stage = one('.paper-stage');
   const rotation = one('.rotation');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -53,16 +52,16 @@ if (hero) {
     slide = (index + slides.length) % slides.length;
     slides.forEach((el, i) => {
       el.hidden = i !== slide;
-      headlines[i].hidden = el.hidden;
-      leads[i].setAttribute('aria-hidden', el.hidden);
+      captions[i].setAttribute('aria-hidden', el.hidden);
       previews[i].setAttribute('aria-pressed', !el.hidden);
     });
+    hero.dataset.art = previews[slide].dataset.art;
     const next = previews[(slide + 1) % slides.length];
     stage.style.setProperty('--peek', `url("${next.querySelector('img').src}")`);
     one('.counter span').textContent = String(slide + 1).padStart(2,'0');
     one('.counter i').style.setProperty('--pct', (slide + 1) * 100 / slides.length + '%');
     one('.copy .btn').href = previews[slide].dataset.quote;
-    if (manual) one('.announcement').textContent = previews[slide].getAttribute('aria-label');
+    if (manual) one('.announcement').textContent = captions[slide].innerText;
     schedule();
   }
 
