@@ -1,7 +1,8 @@
-import { mkdirSync, writeFileSync } from 'node:fs';
-import { phone, profile, categories, works, services, questions } from './content.mjs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { phone, profile, categories, works, videos, showcase, services, questions } from './content.mjs';
 const base='https://sujeetarts.shop/';
 const icons={
+ watch:'<path d="M7 4 20 12 7 20Z" fill="currentColor"/>',
  whatsapp:'<path d="M20.7 11.9a8.8 8.8 0 0 1-13 7.7L3 21l1.3-4.6A8.8 8.8 0 1 1 20.7 12Z"/><path fill="currentColor" stroke="none" d="M8.3 7.1c.3-.2 1-.2 1.2.1l1 2.3c.2.5-.4 1-.9 1.6.8 1.6 2 2.6 3.6 3.2l1.2-1.4c.2-.2.4-.2.7-.1l2.2 1.1c.5.4.1 1.8-.5 2.2-1.1.9-2.1 1-4.3 0-2.7-1.1-4.3-3.2-5.1-4.8-.9-1.7-.5-3.3.9-4.2Z"/>',
  insta:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.6" r=".6"/>',
  arrow:'<path d="M3 12h18m-7-7 7 7-7 7"/>',
@@ -15,6 +16,7 @@ const mark=`<svg class="stroke" viewBox="0 0 300 18" aria-hidden="true"><path fi
 const pathFor=(hi,slug)=>(hi?'hi/':'')+(slug?slug+'/':'');
 const pages=['','gallery','about','contact',...Object.keys(services)];
 const sitemap=[];
+const thumbnail=key=>existsSync('assets/images/'+key+'-small.webp')?key+'-small':key;
 function render(hi,slug){
  const t=(a,b)=>hi?b:a;
  const tr=pair=>pair[Number(hi)];
@@ -48,31 +50,64 @@ function render(hi,slug){
  <button class="menu" aria-label="${t('Menu','मेनू')}" aria-controls="nav" aria-expanded="false">${icon('menu')}${icon('close')}</button></div></div></header>`;
  const artImg=(i,hero=false)=>{
    const [key,,,,alt]=works[i];
-   return `<img src="${img(key)}" alt="${tr(alt)}" ${i<3||i===5?`srcset="${img(key+'-small')} 600w, ${img(key)} 1280w" sizes="(max-width: 700px) 70vw, 35vw"`:''} ${hero?'fetchpriority="high"':'loading="lazy"'}>`;
+   return `<img src="${img(key)}" alt="${tr(alt)}" ${thumbnail(key)!==key?`srcset="${img(key+'-small')} 600w, ${img(key)} 1280w" sizes="(max-width: 700px) 70vw, 35vw"`:''} ${hero?'fetchpriority="high"':'loading="lazy"'}>`;
  };
  const control=step=>`<button class="round ${step<0?'prev':'next'}" data-step="${step}" aria-label="${t(step<0?'Previous work':'Next work',step<0?'पिछला चित्र':'अगला चित्र')}">${icon('arrow')}</button>`;
- const hero=`<section class="hero"><div class="wrap split">
+ const featured=Object.entries(showcase).map(([key,copy])=>{
+   const i=works.findIndex(work=>work[0]===key);
+   const [,category,post,label]=works[i];
+   const [first,second,lead]=tr(copy);
+   const request=t(
+     `Hi Sujeet! I like “${tr(label)}” on sujeetarts.shop. Could you quote for a similar ${['','portrait','landscape','still life painting','mural','wildlife painting'][category]} and tell me when it could be ready?`,
+     `नमस्ते सुजीत! मुझे sujeetarts.shop पर “${tr(label)}” पसंद आया। ऐसा चित्र बनवाने की कीमत और समय बताएँ।`
+   );
+   return {i,key,first,second,lead,quote:request+'\n'+profile+post+'/'};
+ });
+ const quoteLabel=t('Get a quote on WhatsApp','WhatsApp पर कीमत पूछें');
+ const workshop=works.findIndex(([key])=>key==='bhu-art-workshop');
+ const tiles=works.map(([key,cat,post,label],i)=>{
+   const video=videos[key] ? root+'assets/videos/'+key+'.mp4' : '';
+   const isWorkshop=i===workshop;
+   const message=isWorkshop
+     ? t('Hi Sujeet! I watched your BHU workshop video. Can I get a quote for a custom painting? ','नमस्ते सुजीत! मैंने आपकी बीएचयू कार्यशाला का वीडियो देखा। अपनी पसंद की पेंटिंग बनवाने की कीमत बताएँ। ')
+     : t('Hi Sujeet! I saw “'+tr(label)+'” on sujeetarts.shop. Can you quote for a similar piece? ','नमस्ते सुजीत! मैंने sujeetarts.shop पर “'+tr(label)+'” देखा। ऐसा चित्र बनवाने की कीमत बताएँ। ');
+   return `<article data-category="${cat}"${video?` data-video="${video}"`:''}>
+ <div class="art-cover">
+ <a class="work ${key}" href="${isWorkshop?video:img(key)}" data-open="${i}" ${isWorkshop?'data-play-video':''}>${artImg(i)}<span>${icon('out')}</span></a>
+${video?`<a class="play-badge" href="${video}" data-open="${i}" data-play-video aria-label="${t('Watch video','वीडियो देखें')} · ${tr(label)}">${icon('watch')} ${videos[key]}</a>`:''}
+ </div><h3>${tr(label)}</h3>
+ <a class="ask" data-source="${profile+post}/" href="${wa(message+profile+post+'/')}">${isWorkshop?t('Get a quote','कीमत पूछें'):t('Order similar','ऐसा चित्र बनवाएँ')} ${icon('out')}</a>
+ </article>`;
+ }).join('\n');
+ const hero=`<section class="hero" aria-label="${t('Art commissions','अपनी पसंद का चित्र बनवाएँ')}" aria-roledescription="${t('carousel','चित्र स्लाइडर')}"><div class="wrap split">
  <div class="copy">
  <p class="eyebrow">${t('Sujeet Kumar &nbsp;·&nbsp; Varanasi, India','सुजीत कुमार &nbsp;·&nbsp; वाराणसी, भारत')}</p>
- <h1>${t('Your photo,','आपकी तस्वीर,')}<br><em>${t('hand-drawn.','मेरी कला।')}${mark}</em></h1>
- <p class="lead">${t('Custom pencil sketches, charcoal portraits and paintings, drawn by hand from your favourite photos.','आपकी पसंदीदा फ़ोटो से हाथ से बनाए गए पेंसिल स्केच, चारकोल पोर्ट्रेट और पेंटिंग।')}</p>
- <div class="links">${order(t('Order on WhatsApp','WhatsApp पर ऑर्डर करें'))}<a class="down" href="#gallery">${t('View gallery','गैलरी देखें')} ${icon('arrow')}</a></div>
+ <h1>${featured.map(({first,second},j)=>`<span class="headline" ${j?'hidden':''}>${first}<br><em>${second}${mark}</em></span>`).join('')}</h1>
+ <div class="prompts">${featured.map(({lead},j)=>`<p class="lead" ${j?'aria-hidden="true"':''}>${lead}</p>`).join('')}</div>
+ <div class="links">${order(quoteLabel,featured[0].quote)}<a class="watch-link" href="${root}assets/videos/bhu-art-workshop.mp4" data-open="${workshop}" data-play-video>${icon('watch')}${t('Watch me paint','वीडियो देखें')}</a></div>
  </div>
- <div class="showcase" role="group" aria-label="${galleryTitle}">
- <div class="paper-stage">${[1,5,2,0].map((i,j)=>`<button class="print" data-open="${i}" ${j?'hidden':''}>${artImg(i,!j)}</button>`).join('')}</div>
- <div class="counter">${control(-1)}<span aria-live="polite">01</span><i></i>04${control(1)}</div></div></div></section>`;
+ <div class="showcase">
+ <div class="paper-stage">${featured.map(({i,key},j)=>`<button class="print${['portrait-in-pink','peacock','charcoal-portrait','moored-boats','lion-mural'].includes(key)?'':' wide'}" data-open="${i}" ${j?'hidden':''}>${artImg(i,!j)}</button>`).join('')}</div>
+ <div class="counter">${control(-1)}<span>01</span><i style="--count:${featured.length}"></i>${String(featured.length).padStart(2,'0')}${control(1)}
+ <button class="rotation" data-play="${t('Play slideshow','स्लाइड चलाएँ')}" data-pause="${t('Pause slideshow','स्लाइड रोकें')}" hidden>
+ <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path class="pause" d="M5 3h3v14H5zm7 0h3v14h-3z"/><path class="play" d="M5 2l12 8-12 8z"/></svg></button></div>
+ </div>
+ <div class="previews" role="group" aria-label="${t('Choose an artwork','चित्र चुनें')}">
+ ${featured.map(({key,first,second,quote},j)=>`<button aria-label="${first} ${second}" aria-pressed="${!j}" data-quote="${wa(quote)}"><img alt="" src="${img(thumbnail(key))}"></button>`).join('')}
+ </div>
+ <span class="announcement" aria-live="polite"></span>
+ </div></section>`;
  const heading=title=>slug?`<h1>${title}</h1>`:`<h2>${title}</h2>`;
  const gallery=`<section class="wrap section" id="gallery">
  <div class="section-head">${heading(galleryTitle)}
  <div class="filters" role="group" aria-label="${t('Filter gallery','चित्र चुनें')}">${categories.map((c,i)=>`<button data-filter="${i}" aria-pressed="${i===0}">${tr(c)}</button>`).join('')}</div></div>
- <div class="grid">${works.map(([key,cat,post,label],i)=>`<article data-category="${cat}">
- <a class="work" href="${img(key)}" data-open="${i}">${artImg(i)}<span>${icon('out')}</span></a>
- <h3>${tr(label)}</h3><a class="ask" data-source="${profile+post}/" href="${wa(t('Hi Sujeet! I saw “'+tr(label)+'” on sujeetarts.shop. Can you quote for a similar piece? ','नमस्ते सुजीत! मैंने sujeetarts.shop पर “'+tr(label)+'” देखा। ऐसा चित्र बनवाने की कीमत बताएँ। ')+profile+post+'/')}">${t('Order similar','ऐसा चित्र बनवाएँ')} ${icon('out')}</a>
- </article>`).join('\n')}</div>
+ <div class="grid">${tiles}</div>
  <div class="gallery-end">${link(profile,icon('insta')+' '+t('More on Instagram','Instagram पर और देखें'))}</div>
  <dialog aria-labelledby="work-title"><form method="dialog"><button class="round" aria-label="${t('Close','बंद करें')}">${icon('close')}</button></form>
- <div class="viewer">${control(-1)}<img alt="">${control(1)}</div>
- <h3 id="work-title" aria-live="polite"></h3><div class="links"><a class="btn" target="_blank" rel="noopener">${icon('whatsapp')}${t('Order similar','ऐसा चित्र बनवाएँ')}</a><a class="source link">Instagram ${icon('out')}</a></div></dialog></section>`;
+ <div class="viewer">${control(-1)}<img alt=""><video hidden controls playsinline muted preload="none"></video>${control(1)}</div>
+ <h3 id="work-title" aria-live="polite"></h3>
+ <button class="switch-media" data-video-label="${t('Watch video','वीडियो देखें')}" data-image-label="${t('View painting','चित्र देखें')}" hidden></button>
+ <p class="video-error" hidden>${t('Video unavailable. Open the original on Instagram below.','वीडियो उपलब्ध नहीं है। नीचे Instagram पर देखें।')}</p><div class="links"><a class="btn" target="_blank" rel="noopener">${icon('whatsapp')}${t('Order similar','ऐसा चित्र बनवाएँ')}</a><a class="source link">Instagram ${icon('out')}</a></div></dialog></section>`;
  const about=`<section id="about" class="tint"><div class="wrap section bio">
  <img src="${img('sujeet-kumar')}" loading="lazy" alt="${t('Sujeet Kumar','सुजीत कुमार')}">
  <div><p class="eyebrow">${t('The artist','कलाकार')}</p>${heading(aboutTitle)}
@@ -90,7 +125,7 @@ function render(hi,slug){
  <p>${t('Attach a photo in WhatsApp and tell me the size, number of people, city and date you have in mind. I’ll reply with a quote and availability.','WhatsApp पर फ़ोटो के साथ आकार, लोगों की संख्या, शहर और तारीख भेजें। मैं कीमत और उपलब्धता बताऊँगा।')}</p>
  <div class="links">${order('+91 '+phone.slice(2,7)+' '+phone.slice(7))}${link(profile,'@sketchartistrj')}</div></section>`;
  const detail=service?`<section class="wrap section narrow"><p class="eyebrow">Sujeet Arts</p><h1>${tr(service[0])}</h1>
- ${slug==='charcoal-portrait'?artImg(1,true):''}<p>${tr(service[1])}</p>
+ ${slug==='charcoal-portrait'?artImg(works.findIndex(([key])=>key==='charcoal-portrait'),true):''}<p>${tr(service[1])}</p>
  <h3>${t('Choosing your photo','फ़ोटो कैसे चुनें')}</h3><p>${tr(service[2])}</p>
  <div class="links">${order(t('Request a quote','कीमत पूछें'),tr(service[0])+' · '+msg)}${link(page('gallery'),t('See gallery','गैलरी देखें'))}</div></section>`:'';
  const main=slug?({gallery,about,contact}[slug]||detail)+faq:hero+gallery+about+how+faq;

@@ -6,7 +6,8 @@ Open index.html directly, or serve the folder with a static HTTP server. The del
 
 - Edit the number, gallery, commission descriptions and FAQ in tools/content.mjs. The number uses the country code and digits only.
 - Shared page templates and translations live in tools/build.mjs. Run `node tools/build.mjs` from the project root after editing either module. It regenerates the English and Hindi HTML and sitemap. No npm install is required.
-- Update assets/site.css and assets/site.js directly. The gallery uses image filenames in assets/images. When reordering works, update the featured slide list and thumbnail indexes in tools/build.mjs.
+- Update assets/site.css and assets/site.js directly. The gallery uses image filenames in assets/images. A matching -small.webp file is used automatically when available.
+- The showcase entries in tools/content.mjs set the homepage carousel order and bilingual copy. Each key matches the corresponding artwork filename without the extension. The quote button uses that artwork’s Instagram link. The slideshow advances every seven seconds until a visitor selects a piece or pauses it. Reduced motion starts it paused.
 - To rebuild the upload package in PowerShell, run the following command from the project root.
 
 ```powershell
@@ -21,6 +22,10 @@ tar.exe -a -cf sujeetarts-site.zip index.html 404.html robots.txt sitemap.xml as
 
 ## Image sources
 
-The seven gallery images and the artist photo are local WebP exports of public posts on [@sketchartistrj](https://www.instagram.com/sketchartistrj/). Each gallery record includes its original post path. The artist photo comes from [this post](https://www.instagram.com/sketchartistrj/p/Df3wp5ExCqU/). Three gallery works use smaller reel covers. Gallery titles describe the images. The charcoal portrait, landscapes and other artworks are from the profile. The paper and pencils in desk.webp are an AI-generated background. Font licences are in assets/fonts.
+The nine artworks, workshop cover and artist photo are local WebP exports of public posts on [@sketchartistrj](https://www.instagram.com/sketchartistrj/). Each gallery record includes its original post path. The artist photo comes from [this post](https://www.instagram.com/sketchartistrj/p/Df3wp5ExCqU/). Three gallery works use smaller reel covers. The two newest paintings are [Portrait in pink](https://www.instagram.com/sketchartistrj/p/Dhe2ee-soQL/) and [Peacock in the greenery](https://www.instagram.com/sketchartistrj/p/DhVvztvMi4G/). Gallery titles describe the images. The charcoal portrait, landscapes and other artworks are from the profile. The paper and pencils in desk.webp are an AI-generated background. Font licences are in assets/fonts.
+
+The homepage's Watch me paint link opens [Sujeet’s BHU workshop reel](https://www.instagram.com/sketchartistrj/reel/DhhBFq6MB9b/). The workshop, tomato and sunflower reels are silent H.264 video tracks under assets/videos. They load only when opened. The two short clips show finished artwork. Original Instagram links are available in the viewer. Confirm that Sujeet has permission to publish the media, including the workshop footage, before deployment.
+
+The site is a snapshot of the selected posts. To add video to a gallery entry, put the authorised MP4 in assets/videos with the same base name as its poster in assets/images, add the key and playback duration to videos in tools/content.mjs and run the build. The gallery includes video entries in the Videos filter automatically.
 
 No testimonials, reference photographs, payment collection, tracking scripts, guaranteed delivery regions or prices are included.

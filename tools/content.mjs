@@ -3,11 +3,21 @@ export const phone = '919506472794';
 export const profile = 'https://www.instagram.com/sketchartistrj/';
 export const categories = [
   ['All works', 'सभी चित्र'], ['Portraits', 'पोर्ट्रेट'], ['Landscapes', 'प्राकृतिक दृश्य'],
-  ['Still life', 'स्थिर चित्र'], ['Wall art', 'दीवार चित्र']
+  ['Still life', 'स्थिर चित्र'], ['Wall art', 'दीवार चित्र'], ['Wildlife', 'वन्य जीवन'], ['Videos', 'वीडियो']
 ];
+
+// Silent local video tracks. Each key matches the poster and MP4 filename.
+export const videos = {
+  'bhu-art-workshop': '0:18',
+  'cow-and-sunflowers': '0:06',
+  'red-tomato': '0:06'
+};
 
 // Descriptive labels for the public Instagram works, not official titles.
 export const works = [
+  ['bhu-art-workshop', 6, 'reel/DhhBFq6MB9b', ['Painting at BHU','बीएचयू में चित्रकारी'], ['Sujeet painting the university gate at a BHU art workshop','बीएचयू की कला कार्यशाला में विश्वविद्यालय के द्वार का चित्र बनाते सुजीत']],
+  ['portrait-in-pink', 1, 'p/Dhe2ee-soQL', ['Portrait in pink','गुलाबी रंग में पोर्ट्रेट'], ['Painted portrait of a woman in pink with long dark hair against a pale background','हल्की पृष्ठभूमि पर गुलाबी कपड़ों में लंबे काले बालों वाली युवती का पोर्ट्रेट']],
+  ['peacock', 5, 'p/DhVvztvMi4G', ['Peacock in the greenery','हरियाली के बीच मोर'], ['A blue peacock with a long green train perched among leaves','हरी पत्तियों के बीच बैठा नीला मोर और उसके लंबे हरे पंख']],
   ['river-ghats', 2, 'p/Dc31gQiMO6X', ['At the ghats','घाट पर'], ['Boats on a misty river beside sunlit stone steps','धुंधली नदी में नावें और धूप में नहाई घाट की सीढ़ियाँ']],
   ['charcoal-portrait', 1, 'p/Df1AznqMk5t', ['A study in charcoal','चारकोल पोर्ट्रेट'], ['Charcoal portrait of an older man in a turban, in profile','पगड़ी पहने एक बुज़ुर्ग का चारकोल चित्र']],
   ['village-watercolour', 2, 'p/DgFin19sWpL', ['Village light','गाँव की धूप'], ['Watercolour of a village hut in a clearing surrounded by trees','पेड़ों के बीच गाँव की झोपड़ी का जलरंग चित्र']],
@@ -16,6 +26,47 @@ export const works = [
   ['moored-boats', 2, 'p/Dc31dzHs0bW', ['Moored boats','किनारे की नावें'], ['Blue and green boats tied along a sandy riverbank','रेतीले तट पर बंधी नीली और हरी नावें']],
   ['cow-and-sunflowers', 4, 'reel/DQJ6H3Qkc1p', ['Among sunflowers','सूरजमुखी के बीच'], ['A black and white cow looking over a fence among yellow sunflowers','सूरजमुखी के बीच बाड़ के पीछे से झाँकती गाय']]
 ];
+// The order here also sets the order of the prints in the hero.
+// Each language has two headline lines and a short commission prompt.
+export const showcase = {
+  'portrait-in-pink': [
+    ['Painted', 'portraits.', 'Give a hand-painted portrait of someone you love. Send a favourite photo and the date you need it.'],
+    ['रंगों में', 'आपका पोर्ट्रेट।', 'किसी अपने को हाथ से बना रंगीन पोर्ट्रेट उपहार में दें। अपनी पसंदीदा फ़ोटो और तारीख भेजें।']
+  ],
+  'peacock': [
+    ['Wildlife', 'paintings.', 'Bring a favourite bird or animal into your home with a custom painting. Ask about acrylic on canvas.'],
+    ['प्रकृति के', 'खास रंग।', 'अपने पसंदीदा पक्षी या जानवर की पेंटिंग बनवाएँ। कैनवास पर ऐक्रेलिक पेंटिंग के बारे में पूछें।']
+  ],
+  'charcoal-portrait': [
+    ['Hand-drawn', 'portraits.', 'Turn a favourite photo into a pencil or charcoal sketch of yourself, your partner or your family.'],
+    ['हाथ से बने', 'पोर्ट्रेट।', 'अपनी, अपने साथी की या पूरे परिवार की फ़ोटो से पेंसिल या चारकोल स्केच बनवाएँ।']
+  ],
+  'village-watercolour': [
+    ['Watercolour', 'landscapes.', 'Send a photo of your village, garden or favourite view for a watercolour to hang at home.'],
+    ['जलरंग में', 'आपका गाँव।', 'अपने गाँव, बगीचे या किसी पसंदीदा जगह की फ़ोटो भेजें और जलरंग में उसका चित्र बनवाएँ।']
+  ],
+  'lion-mural': [
+    ['Wildlife', 'murals.', 'For a custom wildlife mural, send a photo of your wall, its size and your city.'],
+    ['दीवार पर', 'वन्य जीवन।', 'अपनी दीवार पर पसंदीदा जानवर का चित्र बनवाएँ। कीमत जानने के लिए दीवार की फ़ोटो, माप और शहर भेजें।']
+  ],
+  'red-tomato': [
+    ['Still life', 'paintings.', 'Choose an object you love for a kitchen or dining room painting. Ask about acrylic or oil.'],
+    ['रंगों में', 'स्थिर चित्र।', 'अपनी रसोई या भोजन कक्ष के लिए पसंदीदा वस्तु और रंग चुनें। ऐक्रेलिक और तेल रंग के विकल्प पूछें।']
+  ],
+  'river-ghats': [
+    ['Varanasi', 'river scenes.', 'Capture a morning on the Ganga. Send a photo or tell me which ghat you’d like me to paint.'],
+    ['वाराणसी के', 'गंगा घाट।', 'घाट पर बिताई सुबह को एक पेंटिंग में सँजोएँ। अपने पसंदीदा घाट की फ़ोटो या उसका नाम भेजें।']
+  ],
+  'cow-and-sunflowers': [
+    ['Playful', 'wall art.', 'Brighten a classroom or a child’s room with a custom mural. Send your theme, wall dimensions and city.'],
+    ['दीवारों पर', 'चटख रंग।', 'बच्चों के कमरे या कक्षा के लिए रंगीन भित्ति चित्र बनवाएँ। अपनी पसंद, दीवार का माप और शहर भेजें।']
+  ],
+  'moored-boats': [
+    ['Riverside', 'paintings.', 'Send a travel photo and tell me where you’ll hang the painting. I’ll help you choose a size.'],
+    ['नदी किनारे', 'की यादें।', 'सफ़र की किसी खास तस्वीर को पेंटिंग में बदलवाएँ। आप इसे कहाँ लगाएँगे, बताएँ ताकि मैं आकार सुझा सकूँ।']
+  ]
+};
+
 export const services = {
   'pencil-sketch': [
     ['Pencil sketches from photos', 'फ़ोटो से पेंसिल स्केच'],
