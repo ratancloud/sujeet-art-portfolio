@@ -1,0 +1,44 @@
+{
+  "id": "river-ghats",
+  "order": 7,
+  "category": "landscape",
+  "title": [
+    "Morning at the Ghats",
+    "घाट की सुबह"
+  ],
+  "alt": [
+    "Boats on a misty river beside sunlit stone steps",
+    "धुंधली नदी में नावें और धूप में नहाई घाट की सीढ़ियाँ"
+  ],
+  "description": [
+    "Three boats gather at the foot of the steps. The far bank almost disappears into the morning mist.",
+    "सीढ़ियों के पास तीन नावें हैं। दूर का किनारा सुबह की धुंध में खो जाता है।"
+  ],
+  "medium": null,
+  "subtitle": [
+    "Tell me which Varanasi ghat you remember best and I’ll paint your view of the Ganga.",
+    "बताएँ कि वाराणसी का कौन सा घाट आपके दिल के सबसे करीब है। मैं वहीं से गंगा का दृश्य बनाऊँगा।"
+  ],
+  "image": "river-ghats",
+  "instagram": "p/Dc31gQiMO6X",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    67,
+    59
+  ],
+  "palette": [
+    "#345e77",
+    "#b5cfdf"
+  ],
+  "video": null,
+  "width": 1280,
+  "height": 988,
+  "swatches": [
+    "#382c2c",
+    "#89938d",
+    "#98a4a0",
+    "#b0bdbf",
+    "#bfd0d8"
+  ]
+}

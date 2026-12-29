@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sujeetarts.shop/sitemap.xml
+Sitemap: https://www.sujeetarts.shop/sitemap.xml

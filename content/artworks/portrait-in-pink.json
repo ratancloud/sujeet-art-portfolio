@@ -1,0 +1,47 @@
+{
+  "id": "portrait-in-pink",
+  "order": 1,
+  "category": "portrait",
+  "title": [
+    "A Quiet Smile",
+    "हल्की सी मुस्कान"
+  ],
+  "alt": [
+    "Painted portrait of a woman in pink with long dark hair against a pale background",
+    "हल्की पृष्ठभूमि पर गुलाबी कपड़ों में लंबे काले बालों वाली युवती का पोर्ट्रेट"
+  ],
+  "description": [
+    "The sweep of dark hair frames the face. Fine strokes of rose and lilac pick up the light in the fabric.",
+    "गहरे बाल चेहरे को घेरते हैं। गुलाबी और बैंगनी रंग की महीन लकीरें कपड़े पर पड़ती रोशनी दिखाती हैं।"
+  ],
+  "medium": [
+    "Colour portrait",
+    "रंगीन पोर्ट्रेट"
+  ],
+  "subtitle": [
+    "Turn a favourite photo into a hand-painted portrait, right down to that familiar smile.",
+    "अपनी पसंदीदा फ़ोटो से हाथ से बना पोर्ट्रेट बनवाएँ, उसी जानी-पहचानी मुस्कान के साथ।"
+  ],
+  "image": "portrait-in-pink",
+  "instagram": "p/Dhe2ee-soQL",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    76,
+    21
+  ],
+  "palette": [
+    "#934358",
+    "#f2c9c4"
+  ],
+  "video": null,
+  "width": 1280,
+  "height": 1707,
+  "swatches": [
+    "#3a3d39",
+    "#c2bab1",
+    "#d6cec5",
+    "#e3dfda",
+    "#ecbeb4"
+  ]
+}

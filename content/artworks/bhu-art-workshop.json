@@ -1,0 +1,48 @@
+{
+  "id": "bhu-art-workshop",
+  "order": 0,
+  "category": "video",
+  "title": [
+    "Painting at BHU",
+    "बीएचयू में चित्रकारी"
+  ],
+  "alt": [
+    "Sujeet painting the university gate at a BHU art workshop",
+    "बीएचयू की कला कार्यशाला में विश्वविद्यालय के द्वार का चित्र बनाते सुजीत"
+  ],
+  "description": [
+    "Sujeet painting the university gate at a BHU art workshop",
+    "बीएचयू की कला कार्यशाला में विश्वविद्यालय के द्वार का चित्र बनाते सुजीत"
+  ],
+  "medium": null,
+  "subtitle": [
+    "Sujeet painting the university gate at a BHU art workshop",
+    "बीएचयू की कला कार्यशाला में विश्वविद्यालय के द्वार का चित्र बनाते सुजीत"
+  ],
+  "image": "bhu-art-workshop",
+  "instagram": "reel/DhhBFq6MB9b",
+  "featured": false,
+  "archived": false,
+  "focus": [
+    50,
+    40
+  ],
+  "palette": [
+    "#55402a",
+    "#e5ceb6"
+  ],
+  "video": {
+    "file": "bhu-art-workshop",
+    "seconds": 18,
+    "date": "2026-12-28"
+  },
+  "width": 361,
+  "height": 640,
+  "swatches": [
+    "#73717d",
+    "#ddc4b3",
+    "#e3d2c1",
+    "#eee0d3",
+    "#f59359"
+  ]
+}

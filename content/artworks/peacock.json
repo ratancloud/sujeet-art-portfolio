@@ -1,0 +1,47 @@
+{
+  "id": "peacock",
+  "order": 2,
+  "category": "wildlife",
+  "title": [
+    "Peacock in the Grove",
+    "हरियाली के बीच मोर"
+  ],
+  "alt": [
+    "A blue peacock with a long green train perched among leaves",
+    "हरी पत्तियों के बीच बैठा नीला मोर और उसके लंबे हरे पंख"
+  ],
+  "description": [
+    "A blue neck stands out against the leaves. The long tail falls past the stone into deep green shadow.",
+    "पत्तियों के बीच नीली गर्दन उभरती है। लंबी पूँछ पत्थर से नीचे हरी छाया तक जाती है।"
+  ],
+  "medium": [
+    "Acrylic painting",
+    "ऐक्रेलिक पेंटिंग"
+  ],
+  "subtitle": [
+    "Choose a bird or animal you love for a wildlife painting in rich acrylic colours.",
+    "अपने पसंदीदा पक्षी या जानवर को ऐक्रेलिक के गहरे रंगों में कैनवास पर उतरते देखें।"
+  ],
+  "image": "peacock",
+  "instagram": "p/DhVvztvMi4G",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    58,
+    24
+  ],
+  "palette": [
+    "#005c60",
+    "#a9d2bd"
+  ],
+  "video": null,
+  "width": 1280,
+  "height": 1561,
+  "swatches": [
+    "#151a1a",
+    "#1e3017",
+    "#22331b",
+    "#2c421a",
+    "#54743e"
+  ]
+}

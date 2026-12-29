@@ -1,0 +1,58 @@
+{
+  "pencil-sketch": [
+    [
+      "Pencil sketches from photos",
+      "फ़ोटो से पेंसिल स्केच"
+    ],
+    [
+      "A pencil portrait brings out small details, from a familiar smile to the light in someone’s eyes. Soft shading works especially well for a single face against a simple background.",
+      "पेंसिल स्केच में मुस्कान और आँखों की चमक जैसी बारीकियाँ उभरती हैं। हल्की छाया और सादी पृष्ठभूमि एक चेहरे के चित्र के लिए अच्छी रहती है।"
+    ],
+    [
+      "Choose a sharp, unfiltered photograph taken in daylight. Include the hair and shoulders, and tell me which details you’d like to keep.",
+      "दिन की रोशनी में खींची हुई साफ़, बिना फ़िल्टर की फ़ोटो भेजें जिसमें बाल और कंधे भी दिखें। बताएँ कि कौन सी बारीकियाँ रखनी हैं।"
+    ]
+  ],
+  "charcoal-portrait": [
+    [
+      "Charcoal portraits",
+      "चारकोल पोर्ट्रेट"
+    ],
+    [
+      "Charcoal gives me deep blacks and soft transitions. A sliver of light can pick out the folds of a turban or the fine lines around an eye.",
+      "चारकोल से गहरी काली और मुलायम धूसर छायाएँ बनती हैं। हल्की रोशनी पगड़ी की सिलवटों और आँख के पास की रेखाओं को उभारती है।"
+    ],
+    [
+      "A photo with light falling from one side is ideal. Send one or two favourites and I’ll help you choose the one that works best in black and white.",
+      "एक तरफ़ से रोशनी पड़ती हुई फ़ोटो अच्छी रहती है। एक या दो तस्वीरें भेजें, मैं श्वेत-श्याम चित्र के लिए सही तस्वीर चुनने में मदद करूँगा।"
+    ]
+  ],
+  "couple-sketch": [
+    [
+      "Couple sketches",
+      "कपल स्केच"
+    ],
+    [
+      "A wedding photograph, an anniversary or an ordinary afternoon together can be the starting point for a portrait of two people.",
+      "शादी की तस्वीर, सालगिरह या साथ बिताए किसी खास पल को दो लोगों के पोर्ट्रेट में बदलवाएँ।"
+    ],
+    [
+      "Send a photo where both faces are clear. If you have separate pictures, send both so I can check the angles and lighting. Mention your gift date in the first message.",
+      "ऐसी तस्वीर भेजें जिसमें दोनों चेहरे साफ़ दिखें। अलग तस्वीरें हों तो दोनों भेजें ताकि मैं रोशनी और कोण देख सकूँ। उपहार की तारीख पहले ही बता दें।"
+    ]
+  ],
+  "family-portrait": [
+    [
+      "Family portraits",
+      "परिवार का पोर्ट्रेट"
+    ],
+    [
+      "A family portrait can focus on a parent and child or bring several generations into one drawing. The number of people helps me suggest a paper size with room for each face.",
+      "माता-पिता और बच्चे या कई पीढ़ियों का एक साथ चित्र बनवाएँ। लोगों की संख्या के अनुसार मैं कागज़ का आकार सुझा सकता हूँ ताकि हर चेहरा साफ़ दिखे।"
+    ],
+    [
+      "Send the original group photograph, along with the number of people to include. For a large group, share a closer photo of anyone whose face is hard to see.",
+      "समूह की मूल फ़ोटो और लोगों की संख्या भेजें। जिनका चेहरा साफ़ नहीं दिख रहा है उनकी एक अलग तस्वीर भी भेजें।"
+    ]
+  ]
+}

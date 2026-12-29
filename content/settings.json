@@ -1,0 +1,36 @@
+{
+  "base": "https://www.sujeetarts.shop/",
+  "phone": "919506472794",
+  "instagram": "https://www.instagram.com/sketchartistrj/",
+  "measurementId": "",
+  "categories": {
+    "all": [
+      "All works",
+      "सभी चित्र"
+    ],
+    "portrait": [
+      "Portraits",
+      "पोर्ट्रेट"
+    ],
+    "landscape": [
+      "Landscapes",
+      "प्राकृतिक दृश्य"
+    ],
+    "still-life": [
+      "Still life",
+      "स्थिर चित्र"
+    ],
+    "wall": [
+      "Wall art",
+      "दीवार चित्र"
+    ],
+    "wildlife": [
+      "Wildlife",
+      "वन्य जीवन"
+    ],
+    "video": [
+      "Videos",
+      "वीडियो"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "red-tomato",
+  "order": 6,
+  "category": "still-life",
+  "title": [
+    "Study in Red",
+    "लाल रंग का अध्ययन"
+  ],
+  "alt": [
+    "A single red tomato painted against a deep crimson background",
+    "गहरे लाल रंग की पृष्ठभूमि पर एक टमाटर"
+  ],
+  "description": [
+    "One tomato, a long shadow and a small white highlight. Shades of red carry the whole composition.",
+    "एक टमाटर, लंबी परछाईं और सफ़ेद चमक। लाल रंग के कई रूपों में पूरी रचना बनी है।"
+  ],
+  "medium": [
+    "Acrylic",
+    "ऐक्रेलिक"
+  ],
+  "subtitle": [
+    "Pick a favourite object for a still life in acrylic or oil, painted for your kitchen or dining room.",
+    "अपनी रसोई या भोजन कक्ष के लिए किसी पसंदीदा वस्तु का चित्र ऐक्रेलिक या तेल रंगों में बनवाएँ।"
+  ],
+  "image": "red-tomato",
+  "instagram": "reel/DOOEOiEER8R",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    40,
+    49
+  ],
+  "palette": [
+    "#9b2d25",
+    "#eca69b"
+  ],
+  "video": {
+    "file": "red-tomato",
+    "seconds": 6,
+    "date": "2025-09-05"
+  },
+  "width": 468,
+  "height": 380,
+  "swatches": [
+    "#3c1f1b",
+    "#411f1d",
+    "#612d2a",
+    "#631f1d",
+    "#853b36"
+  ]
+}

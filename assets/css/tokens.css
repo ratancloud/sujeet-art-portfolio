@@ -1,0 +1,6 @@
+:root{--paper:#fcfaf5;--ink:#24231f;--body:#514e48;--line:#29261f29;--accent:#86443a;--wash:#efe2d7;--serif:CG,Hindi,Georgia,serif;--space:clamp(56px,6vw,104px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip:focus{position:absolute;top:8px;left:8px;background:white;color:black;z-index:99;padding:10px}

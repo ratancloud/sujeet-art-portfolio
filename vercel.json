@@ -1,0 +1,1 @@
+{"buildCommand":"node tools/build.mjs --dist","outputDirectory":"dist","trailingSlash":true}

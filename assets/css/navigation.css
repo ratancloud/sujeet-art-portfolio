@@ -1,0 +1,22 @@
+header{position:relative;z-index:4;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar,nav,.language{display:flex;align-items:center}
+.bar{justify-content:space-between;gap:22px;height:84px}
+.brand{display:inline-block;position:relative;font:44px/1 Signature,cursive;white-space:nowrap;transform:rotate(-5deg);-webkit-text-stroke:.6px;letter-spacing:-.035em}
+nav{gap:clamp(18px,2.35vw,44px);font-size:15px;font-weight:550}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.language{gap:6px}
+.language:lang(hi){font-family:system-ui,sans-serif}
+.language svg{width:17px}
+.bar .btn{padding:10px 17px;font-size:14px;background:var(--ink)}
+.bar .btn:hover{background:var(--accent)}
+.bar .actions{flex-wrap:nowrap}
+.bar button.menu,.menu[aria-expanded=false] .close,.menu[aria-expanded=true] .menu{display:none}
+footer{background:#22211e;color:var(--paper)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr .8fr auto;gap:40px;padding:64px 0;font-size:15px}
+.foot p{margin:18px 0;color:#d8d2c9}
+.foot div:not(:first-child) a,.foot .privacy{display:block;margin-bottom:10px}
+.foot a:hover,.foot button:hover{color:white;text-decoration:underline}
+.foot .btn{align-self:start;background:var(--paper);color:var(--ink)}
+.foot .btn:hover{color:var(--ink)}
+.consent{position:fixed;z-index:8;bottom:16px;left:16px;padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 30px #21191029;width:min(400px,calc(100vw - 32px));font-size:14px}
+.consent button{padding:7px 15px;margin:12px 8px 0 0;border:1px solid;border-radius:28px}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Studio · Sujeet Arts</title>
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="editor.css">
+<script defer src="editor.js"></script></head>
+<body>
+<header><div class="brand">Sujeet Arts</div><span class="kicker">Local studio</span><a href="/" target="_blank">View site ↗</a></header>
+<main>
+<aside><button class="btn" id="new">+ Add artwork</button><div id="list"></div></aside>
+<form id="editor">
+<div class="row"><h1 id="heading">Add artwork</h1><button type="button" id="archive" hidden>Archive</button></div>
+<p id="status" role="status"></p>
+<section>
+<h2>01 &nbsp; The artwork</h2>
+<div class="fields"><label>Image or video cover<input type="file" id="image" accept="image/jpeg,image/png,image/webp"></label>
+<label>MP4 clip · up to 60 MB<input type="file" id="video" accept="video/mp4"></label></div>
+<p>Use a JPEG, PNG or WebP. Select a point on the image to position the magnifier.</p>
+<div class="fields">
+<button type="button" id="focus" hidden aria-label="Set detail centre with arrow keys"><img id="photo" alt="Artwork preview"><i></i></button>
+<div><video id="clip" controls playsinline hidden></video>
+<label id="published" hidden>Video publication date<input type="date" id="date"></label>
+<button id="clearVideo" type="button" hidden>Remove video</button></div></div>
+<div class="fields">
+<label>Artwork ID · permanent URL<input id="id" required maxlength="72" pattern="[a-z0-9]+(\-[a-z0-9]+)*" placeholder="e.g. morning-light"></label>
+<label>Category<select id="category"></select></label>
+<label>Display order · lowest first<input id="order" type="number" required step="1"></label>
+<label>Instagram post or reel · optional<input id="instagram" placeholder="https://www.instagram.com/…"></label>
+</div>
+<label class="check"><input type="checkbox" id="featured"> Show in homepage carousel</label>
+</section>
+<section>
+<h2>02 &nbsp; Words</h2>
+<p>Describe the artwork in both languages. The medium is optional.</p>
+<div id="text" class="fields"></div>
+</section>
+<section>
+<h2>03 &nbsp; Colour &amp; preview</h2>
+<div id="palette"></div>
+<p>Choose a dark accent for readable white lettering. The five smaller samples appear beside the artwork.</p>
+<div class="actions"><button type="button" id="preview">Preview</button>
+<select aria-label="Preview language" id="language"><option value="en">English</option><option value="hi">हिन्दी</option></select>
+<select aria-label="Preview device" id="device"><option value="390">Phone</option><option value="1366">Desktop</option></select></div>
+<div id="frame" hidden><iframe sandbox="" title="Artwork preview"></iframe></div>
+</section>
+<div class="bottom"><span id="note" role="status">Saves locally. Publish separately.</span><button class="btn" id="save">Save &amp; rebuild</button></div>
+</form>
+</main></body></html>

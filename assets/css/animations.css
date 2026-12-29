@@ -1,0 +1,12 @@
+@media(prefers-reduced-motion:no-preference){
+ a,button{transition:transform .22s,color .24s,background-color .24s}
+ .hero,body,em,.kicker{transition:background-color .6s,color .45s}
+ .hero.changing .print{animation:paper .52s ease-out}
+ .hero.changing .caption[aria-hidden=false]{animation:fade .38s ease-out}
+ .art img,.films img{transition:transform .5s}
+ .films a:hover img{transform:scale(1.04)}
+ .art:hover img,.thumbs a:hover{transform:translateY(-3px)}
+ @keyframes paper{from{opacity:.15;transform:rotate(3deg) translate(5%,-3%)}}
+ @keyframes fade{from{opacity:.2;transform:translateY(7px)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

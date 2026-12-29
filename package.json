@@ -1,0 +1,13 @@
+{
+  "name": "sujeet-arts",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "studio": "node tools/studio/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "release": "node tools/build.mjs --dist"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

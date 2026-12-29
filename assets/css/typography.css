@@ -1,0 +1,5 @@
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-wght-normal.woff2);font-weight:100 1000;font-display:swap}
+@font-face{font-family:CG;src:url(fonts/cormorant-garamond-latin-wght-normal.woff2);font-weight:300 700;font-display:swap}
+@font-face{font-family:CG;src:url(fonts/cormorant-garamond-latin-wght-italic.woff2);font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:Signature;src:url(fonts/allura-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Hindi;src:url(fonts/noto-sans-devanagari-devanagari-wght-normal.woff2);font-weight:100 900;font-display:swap}

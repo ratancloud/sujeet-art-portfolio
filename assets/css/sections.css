@@ -1,0 +1,23 @@
+.duo,.bio{display:grid;grid-template-columns:1fr 1fr;gap:10%}
+.duo .actions{margin-top:22px}
+.duo p:not(.kicker),.bio p:not(.kicker),.bio .text-link{margin-top:20px}
+.bio h2,.bio h1,.duo .kicker+h2{margin-top:16px}
+.commission-list a,summary{border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;padding:18px 0}
+.commission-list a{font:600 clamp(23px,2.25vw,34px)/1.3 var(--serif);letter-spacing:-.025em}
+.commission-list a:lang(hi){font-size:22px}
+.commission-list svg{width:22px}
+.bio{grid-template-columns:34% 1fr;max-width:1100px;align-items:center}
+.bio img{transform:rotate(-3deg);border:12px solid var(--paper);box-shadow:0 8px 25px #28130026}
+#order ol{list-style:none;padding:0;margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:6%}
+#order svg{width:48px;height:48px;stroke:var(--accent);stroke-width:1.3;fill:none;stroke-linejoin:round;margin-bottom:20px}
+#order p{margin-top:10px}
+#faq{border-top:1px solid var(--line);grid-template-columns:36% 1fr}
+summary{font-weight:550;font-size:18px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--accent);font-size:23px}
+details[open] summary:after{content:"−"}
+details:first-child summary{padding-top:3px}
+details p{padding-bottom:15px}
+.closing{text-align:center;padding-inline:6%}
+.closing .actions{justify-content:center;margin-top:25px}
+.closing a svg{margin-left:4px}

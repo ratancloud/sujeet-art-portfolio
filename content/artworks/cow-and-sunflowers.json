@@ -1,0 +1,51 @@
+{
+  "id": "cow-and-sunflowers",
+  "order": 8,
+  "category": "wall",
+  "title": [
+    "Among Sunflowers",
+    "सूरजमुखी के बीच"
+  ],
+  "alt": [
+    "A black and white cow looking over a fence among yellow sunflowers",
+    "सूरजमुखी के बीच बाड़ के पीछे से झाँकती गाय"
+  ],
+  "description": [
+    "A curious face peeks over a wooden fence. Yellow petals reach across an open blue sky.",
+    "लकड़ी की बाड़ के ऊपर एक चेहरा झाँकता है। पीली पंखुड़ियाँ नीले आसमान तक फैली हैं।"
+  ],
+  "medium": [
+    "Mural",
+    "भित्ति चित्र"
+  ],
+  "subtitle": [
+    "Bring a child’s favourite animals and flowers into their room with a colourful wall painting.",
+    "बच्चों के कमरे की दीवार पर उनके पसंदीदा जानवरों और फूलों का रंगीन चित्र बनवाएँ।"
+  ],
+  "image": "cow-and-sunflowers",
+  "instagram": "reel/DQJ6H3Qkc1p",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    47,
+    30
+  ],
+  "palette": [
+    "#8a500a",
+    "#f4ce72"
+  ],
+  "video": {
+    "file": "cow-and-sunflowers",
+    "seconds": 6,
+    "date": "2025-10-23"
+  },
+  "width": 468,
+  "height": 366,
+  "swatches": [
+    "#0161c2",
+    "#292c38",
+    "#c48510",
+    "#c77909",
+    "#e08506"
+  ]
+}

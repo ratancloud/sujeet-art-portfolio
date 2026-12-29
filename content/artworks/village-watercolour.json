@@ -1,0 +1,47 @@
+{
+  "id": "village-watercolour",
+  "order": 4,
+  "category": "landscape",
+  "title": [
+    "Village Light",
+    "गाँव की धूप"
+  ],
+  "alt": [
+    "Watercolour of a village hut in a clearing surrounded by trees",
+    "पेड़ों के बीच गाँव की झोपड़ी का जलरंग चित्र"
+  ],
+  "description": [
+    "A figure on a sunlit path gives a sense of scale to the trees rising behind a low village roof.",
+    "धूप भरी पगडंडी पर एक आकृति से घर के पीछे खड़े पेड़ों की ऊँचाई का अंदाज़ा होता है।"
+  ],
+  "medium": [
+    "Watercolour",
+    "जलरंग"
+  ],
+  "subtitle": [
+    "Send a photo of your village or childhood home for a watercolour full of afternoon light.",
+    "अपने गाँव या बचपन के घर की फ़ोटो भेजें और दोपहर की धूप को जलरंगों में सँजोएँ।"
+  ],
+  "image": "village-watercolour",
+  "instagram": "p/DgFin19sWpL",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    54,
+    58
+  ],
+  "palette": [
+    "#576329",
+    "#d3d6a1"
+  ],
+  "video": null,
+  "width": 1280,
+  "height": 938,
+  "swatches": [
+    "#212619",
+    "#545429",
+    "#625f29",
+    "#c3c8c6",
+    "#c4c3bc"
+  ]
+}

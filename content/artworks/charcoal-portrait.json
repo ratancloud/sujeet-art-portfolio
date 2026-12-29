@@ -1,0 +1,47 @@
+{
+  "id": "charcoal-portrait",
+  "order": 3,
+  "category": "portrait",
+  "title": [
+    "Lines of Time",
+    "वक़्त की लकीरें"
+  ],
+  "alt": [
+    "Charcoal portrait of an older man in a turban, in profile",
+    "पगड़ी पहने एक बुज़ुर्ग का चारकोल चित्र"
+  ],
+  "description": [
+    "Light catches the folds of the turban and the lines around the eye. The rest of the face slips into charcoal shadow.",
+    "रोशनी पगड़ी की सिलवटों और आँख के पास की रेखाओं पर पड़ती है। बाकी चेहरा चारकोल की छाया में डूबता है।"
+  ],
+  "medium": [
+    "Charcoal",
+    "चारकोल"
+  ],
+  "subtitle": [
+    "Bring out the character in a face with a pencil or charcoal sketch from your photo.",
+    "अपनी फ़ोटो से पेंसिल या चारकोल स्केच बनवाएँ, जिसमें चेहरे का हर भाव उभर सके।"
+  ],
+  "image": "charcoal-portrait",
+  "instagram": "p/Df1AznqMk5t",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    65,
+    49
+  ],
+  "palette": [
+    "#414753",
+    "#c2c6ca"
+  ],
+  "video": null,
+  "width": 1280,
+  "height": 1707,
+  "swatches": [
+    "#1d1d1b",
+    "#262422",
+    "#42403c",
+    "#4f504d",
+    "#6c6865"
+  ]
+}

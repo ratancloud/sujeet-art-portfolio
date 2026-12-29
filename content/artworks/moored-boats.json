@@ -1,0 +1,44 @@
+{
+  "id": "moored-boats",
+  "order": 9,
+  "category": "landscape",
+  "title": [
+    "Moored Boats",
+    "किनारे की नावें"
+  ],
+  "alt": [
+    "Blue and green boats tied along a sandy riverbank",
+    "रेतीले तट पर बंधी नीली और हरी नावें"
+  ],
+  "description": [
+    "From above, the boats form a loose arc along the riverbank. A few strokes of turquoise break up the sandy colours.",
+    "ऊपर से नावें नदी किनारे एक चाप बनाती हैं। रेत के बीच फ़िरोज़ी रंग चमकता है।"
+  ],
+  "medium": null,
+  "subtitle": [
+    "Turn a riverside travel photo into a painting sized to fit your favourite spot at home.",
+    "सफ़र में खींची नदी किनारे की फ़ोटो से अपने घर की जगह के हिसाब से पेंटिंग बनवाएँ।"
+  ],
+  "image": "moored-boats",
+  "instagram": "p/Dc31dzHs0bW",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    55,
+    52
+  ],
+  "palette": [
+    "#21635e",
+    "#b9d8d2"
+  ],
+  "video": null,
+  "width": 1280,
+  "height": 1635,
+  "swatches": [
+    "#aa957c",
+    "#b5a898",
+    "#c2b9aa",
+    "#cfcabe",
+    "#d2ccc3"
+  ]
+}

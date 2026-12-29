@@ -1,0 +1,108 @@
+@media(max-width:1150px){
+ .wrap{width:91%}
+ .bar,.bar .actions{gap:15px}
+ .brand{font-size:38px}
+ .copy .actions{gap:15px;font-size:14px}
+ .copy .btn{padding:13px 16px}
+ .thumbs{gap:8px}
+ .stage{padding-left:7%}
+ .swatches{right:-2%}
+ .caption-row{display:block}
+ .ask{display:inline-block}
+}
+@media(max-width:960px){
+ .bar{height:72px}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);box-shadow:0 16px 20px #26140718;padding:15px 5% 20px}
+ nav.open{display:grid;gap:0}
+ nav a{padding:9px}
+ .bar button.menu{display:grid;place-items:center;width:34px;height:42px}
+ .menu svg{width:24px;height:24px}
+ .copy .actions{gap:10px;font-size:13px}
+ .watch{gap:5px}
+ .watch svg{width:23px;height:23px;padding:4px}
+ .copy .btn{padding:12px 10px;gap:6px}
+ .prints{--art-height:40vw}
+ .swatches{right:-4%}
+ .swatches button{width:24px;height:24px}
+ .copy h1{font-size:7.6vw}
+ .copy h1:lang(hi){font-size:5.5vw}
+ .thumbs a{min-width:0;flex-basis:28px}
+ .controls{gap:9px}
+ .controls i{width:55px}
+ .split{min-height:520px}
+ .foot{grid-template-columns:1fr 1fr}
+ .caption p{max-width:100%}
+ .single .lens{left:-15%}
+}
+@media(max-width:780px){
+ .bar{height:66px}
+ .brand{font-size:35px}
+ .language{font-size:14px}
+ .bar .actions{gap:10px}
+ .bar .btn{padding:7px;gap:0}
+ .bar .btn span{position:absolute;clip-path:inset(50%);width:1px;overflow:hidden}
+ .hero:before{background:linear-gradient(#fffdf9f2,#fffdf9cd 42%,#fffdf934 76%,#fffdf9ba)}
+ .hero:after{filter:none;background-image:url(images/desk-small.webp);background-size:auto 65%;background-position:62% bottom;mask-image:linear-gradient(transparent 38%,black 62%)}
+ .split{display:flex;flex-direction:column;padding:24px 0;gap:21px;text-align:center}
+ .copy,.thumbs{align-self:center;width:100%}
+ .copy .kicker{font-size:10px;justify-content:center;gap:10px}
+ .copy .kicker:after{content:"";width:32px;height:1.5px;background:currentColor}
+ .copy h1{font-size:clamp(52px,14vw,80px);margin:12px 0 27px}
+ .copy h1:lang(hi){font-size:clamp(40px,10vw,62px)}
+ .caption h2{font-size:25px;margin-bottom:5px}
+ .caption h2:lang(hi){font-size:21px}
+ .caption p{margin-inline:auto;font-size:15px;line-height:1.45;max-width:420px;text-wrap:balance}
+ .copy .actions{margin-top:17px;justify-content:center}
+ .stage{width:min(100%,520px);gap:15px;padding-left:0}
+ .prints{--art-height:min(66vw,350px)}
+ .canvas{padding:8px;--frame:16px}
+ .canvas img{max-height:calc(var(--art-height) - 16px)}
+ .swatches{right:1%;gap:5px}
+ .swatches button:before{inset:2px 4px}
+ .swatches small{font-size:9px}
+ .lens{left:-22%;border-width:3px}
+ .lens:after{font-size:18px;width:23px;height:23px}
+ .thumbs{max-width:510px;margin:-5px auto 0;gap:7px}
+ .controls .round{width:38px;height:38px}
+ .row{gap:15px;margin-bottom:23px}
+ .filters{gap:6px 15px;font-size:13px}
+ .collection{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 15px}
+ .collection article:nth-child(n){margin:0}
+ .collection article:nth-child(even){margin-top:23px}
+ .collection:has([hidden]) article:nth-child(n){margin:0}
+ .expand{width:33px;height:33px;bottom:7px;right:7px}
+ .caption-row{padding-top:12px}
+ .caption-row h3{font-size:23px}
+ .caption-row h3:lang(hi){font-size:19px}
+ .caption-row p,.ask{font-size:13px}
+ .duo,.single,.bio,#faq,#order ol{grid-template-columns:1fr;gap:34px}
+ .single{--art-height:52vh}
+ .single .inspection{max-width:76%}
+ .single .actions{gap:14px}
+ .bio img{width:63%;max-width:265px;justify-self:center}
+ summary{font-size:16px}
+ #order svg{margin-bottom:9px}
+ .films{gap:16px}
+ .foot{gap:24px 12px;font-size:14px}
+ .foot div:first-child{grid-column:1/-1}
+ dialog{padding:8px 8px 20px}
+ .media{position:relative}
+ .media img,.media video{width:100%;max-width:100%;height:51svh}
+ .media button{position:absolute;background:var(--paper);z-index:1;width:35px;height:35px;color:var(--ink)}
+ .media button:last-child{right:0}
+ dialog .actions{gap:12px;font-size:14px}
+ .btn{padding:12px 16px}
+}
+@media(max-width:400px){
+ .copy .actions{font-size:12px}
+ .thumbs{gap:6px}
+ .thumbs a{flex-basis:24px}
+ .brand{font-size:32px}
+ .bar .actions{gap:7px}
+}
+@media(max-width:360px){
+ .watch svg{display:none}
+ .copy .btn{padding-inline:6px;gap:4px}
+ .copy .actions{gap:7px}
+ .language svg{display:none}
+}

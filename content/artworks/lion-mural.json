@@ -1,0 +1,47 @@
+{
+  "id": "lion-mural",
+  "order": 5,
+  "category": "wall",
+  "title": [
+    "The Resting Lion",
+    "विश्राम करता शेर"
+  ],
+  "alt": [
+    "Wall painting of a lion resting beside water",
+    "पानी के पास बैठे शेर का दीवार चित्र"
+  ],
+  "description": [
+    "A lion rests at the water?s edge. Dark strokes in the mane trace the rough texture of the wall.",
+    "पानी के किनारे शेर बैठा है। अयाल की गहरी रेखाओं में दीवार की बनावट दिखती है।"
+  ],
+  "medium": [
+    "Mural",
+    "भित्ति चित्र"
+  ],
+  "subtitle": [
+    "Picture a lion on your wall. Share a photo of the space and its dimensions for a custom mural.",
+    "अपनी दीवार पर शेर का चित्र बनवाने के लिए जगह की फ़ोटो और दीवार का माप भेजें।"
+  ],
+  "image": "lion-mural",
+  "instagram": "reel/DQMrBcTkpnG",
+  "featured": true,
+  "archived": false,
+  "focus": [
+    54,
+    30
+  ],
+  "palette": [
+    "#894819",
+    "#efc491"
+  ],
+  "video": null,
+  "width": 468,
+  "height": 600,
+  "swatches": [
+    "#67492f",
+    "#836453",
+    "#864f28",
+    "#9c8b7a",
+    "#afadb7"
+  ]
+}
